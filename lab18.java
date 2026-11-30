@@ -17,13 +17,13 @@ public class lab18 {
     public static void task1() {
         System.out.println("Попытка 1: Целочисленное деление на ноль (2 / 0)");
         try {
-            System.out.println(2 / 0); // Здесь вылетит ArithmeticException
+            System.out.println(2 / 0); // ArithmeticException
         } catch (ArithmeticException e) {
             System.out.println("Поймано исключение: Деление на ноль!");
         }
 
         System.out.println("Попытка 2: Дробное деление на ноль (2.0 / 0.0)");
-        // В Java деление дробных чисел на ноль не вызывает ошибку, а дает бесконечность
+        // деление дробных чисел на ноль дает бесконечность
         System.out.println(2.0 / 0.0);
     }
 
@@ -40,10 +40,10 @@ public class lab18 {
         }
         // 2: Ловим конкретные ошибки
         catch (NumberFormatException e) {
-            System.out.println("Ошибка: Вы ввели не целое число (NumberFormatException)");
+            System.out.println("Ошибка: ввели не целое число (NumberFormatException)");
         }
         catch (ArithmeticException e) {
-            System.out.println("Ошибка: Деление на ноль (ArithmeticException)");
+            System.out.println("Ошибка: деление на ноль (ArithmeticException)");
         }
         catch (Exception e) {
             System.out.println("Поймано какое-то другое общее исключение: ");
